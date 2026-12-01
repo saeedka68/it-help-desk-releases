@@ -1,10 +1,10 @@
 {
-  "catalogVersion": "1.0.0",
+  "catalogVersion": "1.0.9",
   "minAppVersionCode": 1,
-  "latestAppVersionCode": 173,
-  "latestAppVersionName": "1.0.73",
-  "apkDownloadUrl": "https://github.com/saeedka68/it-help-desk-releases/releases/download/v1.0.73/IT-Toolkit-v1.0.73.apk",
-  "changelogFa": "نسخه اولیه IT Toolkit با پشتیبانی از همگام‌سازی GitHub و انتخاب محیط اجرای دستورات.",
+  "latestAppVersionCode": 170,
+  "latestAppVersionName": "1.0.70",
+  "apkDownloadUrl": "https://github.com/saeedka68/it-help-desk-releases/releases/download/v1.0.70/IT-Toolkit-v1.0.70.apk",
+  "changelogFa": "نسخه پایدار فعلی برنامه؛ به‌روزرسانی فقط هنگام انتشار رسمی نسخه جدید ارسال می‌شود.",
   "categories": [],
   "commands": []
 }

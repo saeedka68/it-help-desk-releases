@@ -1,9 +1,9 @@
 {
   "catalogVersion": "1.0.9",
   "minAppVersionCode": 1,
-  "latestAppVersionCode": 180,
-  "latestAppVersionName": "1.0.80",
-  "apkDownloadUrl": "https://github.com/saeedka68/it-help-desk-releases/releases/download/v1.0.80/IT-Toolkit-v1.0.80.apk",
+  "latestAppVersionCode": 181,
+  "latestAppVersionName": "1.0.81",
+  "apkDownloadUrl": "https://github.com/saeedka68/it-help-desk-releases/releases/download/v1.0.81/IT-Toolkit-v1.0.81.apk",
   "changelogFa": "نسخه پایدار فعلی برنامه؛ به‌روزرسانی فقط هنگام انتشار رسمی نسخه جدید ارسال می‌شود.",
   "categories": [],
   "commands": []
